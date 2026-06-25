@@ -1,0 +1,7 @@
+name: CJXCore
+version: ${version}
+main: me.cjx.core.CjxCorePlugin
+api-version: "1.26"
+author: CJX
+description: Shared helpers and service APIs for CJX plugins.
+loadbefore: [Money]
